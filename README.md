@@ -27,7 +27,7 @@ The project demonstrates the integration of Large Language Models (LLMs) with sp
 | Speech Recognition | Converting voice input into text |
 | Text-to-Speech (TTS) | Converting generated responses into audio |
 | Speech-to-Text (STT) | Converting audio into text |
-| IBM Watson speech library |
+| IBM Watson speech library | Speech recognition library |
 
 ## ⚙️ How It Works
 
@@ -43,15 +43,21 @@ The application follows a conversational workflow:
 
 ## 📸 Screenshots / Demo
 
-<img width="1420" height="694" alt="Screenshot 2026-12-24 at 19 30 25" src="https://github.com/user-attachments/assets/9a4a52d5-37b9-4298-8b69-17703692669b" />
+<img width="1427" height="729" alt="Screenshot 2026-12-24 at 19 30 38" src="https://github.com/user-attachments/assets/ee2215bc-922f-40b4-8310-6065d4774d4a" />
+
 <br/><br/>
-<img width="1427" height="729" alt="Screenshot 2026-12-24 at 19 30 38" src="https://github.com/user-attachments/assets/bc8d4484-75a4-4aad-b05a-ad487dcb929b" />
 
-<br/><br/><img width="1428" height="716" alt="Screenshot 2026-12-24 at 19 32 52" src="https://github.com/user-attachments/assets/f1fe8852-95d0-45f3-8c29-c46811f58904" />
-<br/><br/><img width="1415" height="708" alt="Screenshot 2026-12-24 at 19 33 08" src="https://github.com/user-attachments/assets/036e858b-7006-4323-b8df-33607220ed53" />
+<img width="1420" height="694" alt="Screenshot 2026-12-24 at 19 30 25" src="https://github.com/user-attachments/assets/dc5a4f82-f841-489a-9b19-d0df2470fb43" />
+
+<br/><br/>
 
 
+<img width="1428" height="716" alt="Screenshot 2026-12-24 at 19 32 52" src="https://github.com/user-attachments/assets/f3f1d146-592f-43ac-82d8-25c6dc6390a2" />
 
+<br/><br/>
+
+
+<img width="1415" height="708" alt="Screenshot 2026-12-24 at 19 33 08" src="https://github.com/user-attachments/assets/6d9bf98f-2e55-4063-ae80-04f0385f38f2" />
 
 
 ## 👩‍💻 Author
